@@ -20,3 +20,8 @@
 > [웹 내에서 간단히 알림을 구현하는 법 - Web Notification](https://stickode.tistory.com/601)
 
 위 레퍼런스를 이용 및 연구하여 웹 알림에 대한 기반 다질 예정
+
+## 240521 화요일 : SMS 문자 보내기 레퍼런스 수집
+> [python으로 간단한 구현](https://velog.io/@minsgy/%EC%9E%90%EB%8F%99-%EB%AC%B8%EC%9E%90-%EC%A0%84%EC%86%A1-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EB%A7%8C%EB%93%A4%EA%B8%B0)
+>
+> [알림톡미 사용](https://m.blog.naver.com/365aoslwj/221550373078)
