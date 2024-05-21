@@ -25,3 +25,5 @@
 > [python으로 간단한 구현](https://velog.io/@minsgy/%EC%9E%90%EB%8F%99-%EB%AC%B8%EC%9E%90-%EC%A0%84%EC%86%A1-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EB%A7%8C%EB%93%A4%EA%B8%B0)
 >
 > [알림톡미 사용](https://m.blog.naver.com/365aoslwj/221550373078) -> 사업자 등록 해야함 Holy Moly
+>
+> [에이픽 API](https://apick.app/)
