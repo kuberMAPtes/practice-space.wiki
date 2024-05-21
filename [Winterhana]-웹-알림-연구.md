@@ -27,3 +27,5 @@
 > [알림톡미 사용](https://m.blog.naver.com/365aoslwj/221550373078) -> 사업자 등록 해야함 Holy Moly
 >
 > [에이픽 API](https://apick.app/)
+>
+> [솔라피 API](https://solapi.com/guides/sms-howtosend/)
