@@ -33,4 +33,6 @@
 ## 240521 화요일 : SMS 문자 보내기 레퍼런스 수집 + 구현
 > [스쿨호스팅 API](https://www.phps.kr/?mode=pc)
 >
-> [Cafe24 호스팅](https://hosting.cafe24.com/?controller=new_product_page&page=kakao-sms)
+> [Cafe24 호스팅](https://hosting.cafe24.com/?controller=new_product_page&page=kakao-sms) 
+>
+> ㄴ [이에 대한 블로그 레퍼런스](https://hyuntaekhong.github.io/blog/SMS_API/)
