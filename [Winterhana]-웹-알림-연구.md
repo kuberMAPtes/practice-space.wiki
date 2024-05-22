@@ -29,3 +29,8 @@
 > [에이픽 API](https://apick.app/)
 >
 > [솔라피 API](https://solapi.com/guides/sms-howtosend/)
+
+## 240521 화요일 : SMS 문자 보내기 레퍼런스 수집 + 구현
+> [스쿨호스팅 API](https://www.phps.kr/?mode=pc)
+>
+> [Cafe24 호스팅](https://hosting.cafe24.com/?controller=new_product_page&page=kakao-sms)
