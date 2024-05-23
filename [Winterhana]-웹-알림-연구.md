@@ -30,9 +30,14 @@
 >
 > [솔라피 API](https://solapi.com/guides/sms-howtosend/)
 
-## 240521 화요일 : SMS 문자 보내기 레퍼런스 수집 + 구현
+## 240522 수요일 : SMS 문자 보내기 레퍼런스 수집 + 구현
 > [스쿨호스팅 API](https://www.phps.kr/?mode=pc)
 >
 > [Cafe24 호스팅](https://hosting.cafe24.com/?controller=new_product_page&page=kakao-sms) 
 >
 > ㄴ [이에 대한 블로그 레퍼런스](https://hyuntaekhong.github.io/blog/SMS_API/)
+
+## 240523 목요일 : 예제 코드를 통한 문자 보내기 구현 완료
+Cafe24 API를 이용하여 구현했습니다. 남은 시간에 이걸 잘 사용할 수 있도록 변형할 예정입니다.
+
+개인 프로젝트에서 테스트를 해서 커밋은 따로 없을 예정입니다. (사유 : 개인 정보 있음)  
