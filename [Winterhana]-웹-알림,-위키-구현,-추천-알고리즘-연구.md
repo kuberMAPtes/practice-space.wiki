@@ -45,6 +45,8 @@
 > [미디어 위키 기본 설정](https://dololak.tistory.com/656)
 >
 > [미디어 위키 기본 설정 - 2](https://timestamp.tistory.com/2)
+>
+> [기본 환경 설정](https://soda-dev.tistory.com/52#google_vignette)
 
 미디어위키, 도쿠위키 중 하나를 고민하고 있습니다.
 (진행 중...)
