@@ -49,4 +49,6 @@
 > [기본 환경 설정](https://soda-dev.tistory.com/52#google_vignette) [기본 환경 설정 - 2](https://programming-workspace.tistory.com/19)
 
 미디어위키, 도쿠위키 중 하나를 고민하고 있습니다.
-(진행 중...)
+
+## 240524 금요일 : 위키 구현 보류
+역할 위임하고 다른 할 일 찾는 중입니다.
